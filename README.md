@@ -8,4 +8,4 @@ Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-eleva
 
 One-line first-person elevator excuse for stopping between floors.
 `main.py` writes the line to `/output/entry.txt`.
-See CANDIDATES.md for the 25-candidate gate. MIT licensed.
+See CANDIDATES.md for the upgrade gate. MIT licensed.
